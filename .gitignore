@@ -1,0 +1,9 @@
+# Data is large and can be regenerated with src/download_data.py + src/clean.py
+data/raw/
+data/processed/
+data/sales.db
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
